@@ -1,2 +1,3 @@
-Repository: https://github.com/Malarky-is-real/hw4
-Website: https://anthonyportfolio4.netlify.app/
+https://github.com/Malarky-is-real/hw5
+https://anthonyehw5.netlify.app/
+https://anthonyehw5.netlify.app/pages/personal

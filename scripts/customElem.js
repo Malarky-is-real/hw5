@@ -2,7 +2,7 @@ while(document.getElementsByClassName('jsOff').length > 0){
     document.getElementsByClassName('jsOff')[0].classList.replace('jsOff','jsOn')
 }
 
-/*const digimonDict = {'Cherubimon (VICE)':["../images/kerpyRises.png", 'Mega', "Evil bunny", 'Evil bunny JPN'], 'Turuiemon': ["../images/turuieCard.png", 'Champion', 'faveBunny', 'fave bunny jpn'],}
+/*const digimonDict = {'Cherubimon (VICE)':["/images/kerpyRises.png", 'Mega', "Evil bunny", 'Evil bunny JPN'], 'Turuiemon': ["/images/turuieCard.png", 'Champion', 'faveBunny', 'fave bunny jpn'],}
 let currDigiIdx = 0
 
 
